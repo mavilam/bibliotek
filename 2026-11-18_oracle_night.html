@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oracle Night — Bibliotek</title>
+    
+    <meta name="description" content="Paul Auster · 2003">
+    <meta property="og:title" content="Oracle Night — Bibliotek">
+    <meta property="og:description" content="Paul Auster · 2003">
+
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek/assets/card.png">
+    <meta property="og:url" content="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek&#x2F;2026-11-18_oracle_night.html">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔖</text></svg>">
+    <script>
+        (function () {
+            try {
+                var stored = localStorage.getItem('theme');
+                var theme = stored || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {}
+        })();
+    </script>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar entre tema claro y oscuro" title="Cambiar tema"></button>
+    
+    <article>
+        <nav class="homie"><a href="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek/index.html">inicio</a></nav>
+        <h1>Oracle Night</h1>
+        <div class="meta">
+            <span>Paul Auster</span>
+            <span>2003</span>
+            <span class="rating">✦✦✦✧✧</span>
+            <p class="date-read">Leído el 2026-11-18</p>
+            <div class="tags">
+                
+                <span>novela</span>
+                
+                <span>estados unidos</span>
+                
+                <span>en inglés</span>
+                
+            </div>
+        </div>
+        <hr class="review-divider">
+        <div class="content">
+            <p>Lo primero que leí de Paul Auster fue La trilogía de Nueva York. Disfruté bastante de los tres; me gustó especialmente la manera en que la realidad de los protagonistas se enredaba con la que estos se contaban a sí mismos convirtiendo sus vidas en una obsesión opresiva. Pero no tuve un enamoramiento instantáneo. A pesar de ello me he visto pensando en la manera que Auster hilvanaba las diferentes capas de las historias haciendo a sus personajes doblarse sobre sí mismos. Por eso mismo decidí volver a él, y el único libro disponible en mi biblioteca cercana del autor era <em>Oracle Night</em>.</p>
+<p>La novela transcurre en el Brooklyn de 1982. Sidney Orr, un escritor que intenta recomponerse tras haber estado ingresado en el hospital por una grave enfermedad, entra en una papelería regentada por un misterioso comerciante chino y compra un cuaderno azul portugués. Al empezar a escribir en él, la historia que inventa (sobre un editor que abandona toda su vida tras salvarse de milagro de un accidente) comienza a asemejarse peligrosamente a su propia realidad, afectando su matrimonio con Grace y su relación con su amigo y mentor, el famoso escritor John Trause.</p>
+<p>Hay una serie de elementos comunes entre Sidney, Trause y el propio Auster: todos comparten la misma localización en Brooklyn, el oficio de escribir y una relación muy estrecha con la enfermedad. Las relaciones matrimoniales de Trause son las mismas que las de Auster, incluso <em>Trause</em> es, literalmente, un anagrama de <em>Auster</em>, y la primera mujer del autor se llamaba Grace.</p>
+<p>La historia me agarró de primeras. Nada más empezar se colocan varios artefactos que pueden mover la aguja: un cuaderno irresistible que tiene un aura de maldito, los sucesos del protagonista, los de la historia que está escribiendo y esa habilidad que tanto me gustó en los anteriores para entrelazar las dos narraciones. Las dos historias van a ser como una muñeca rusa afectándose una a la otra hasta el punto de pensar que lo escrito en ese cuaderno es algo así como una predicción de lo que pasará en la vida real. ¿Qué hay de cierto en esto? ¿Es Sidney el que se predispone a cumplir lo que escribe o hay algo de mágico en lo escrito?</p>
+<p>Mi problema llega cuando Auster alarga tanto la historia que llega a perder ligeramente mi interés. Además, la historia que va narrando sobre el cuaderno, a la que se dedican varias decenas de páginas en las que se han detallado sucesos con pelos y señales, deja de tener importancia; demasiados recursos narrativos destinados a un callejón sin salida.</p>
+<p>Aun con sus contras y esa sensación de promesa a medio cumplir en su tramo final, leer a Auster sigue siendo una experiencia magnética. Puede que no siempre cierre todas las puertas que abre en esta novela, pero es innegable que es un auténtico virtuoso a la hora de entrelazar realidades y atraparte dentro de su propio laberinto.</p>
+
+        </div>
+    </article>
+
+    <hr class="review-divider">
+    <footer class="footer">
+        <p>A no ser que se indique, todo el contenido de estas reseñas está escrito por un humano (yo mismo).</p>
+    </footer>
+    <script>
+        (function () {
+            var root = document.documentElement;
+            var btn = document.getElementById('theme-toggle');
+
+            function currentTheme() {
+                return root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+            }
+
+            function applyIcon(theme) {
+                btn.textContent = theme === 'dark' ? '☀️' : '🌙';
+            }
+
+            applyIcon(currentTheme());
+
+            btn.addEventListener('click', function () {
+                var next = currentTheme() === 'light' ? 'dark' : 'light';
+                root.setAttribute('data-theme', next);
+                try { localStorage.setItem('theme', next); } catch (e) {}
+                applyIcon(next);
+                document.dispatchEvent(new CustomEvent('themechange', { detail: { theme: next } }));
+            });
+        })();
+    </script>
+</body>
+</html>
