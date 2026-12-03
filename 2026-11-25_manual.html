@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual — Bibliotek</title>
+    
+    <meta name="description" content="Epicteto · 125">
+    <meta property="og:title" content="Manual — Bibliotek">
+    <meta property="og:description" content="Epicteto · 125">
+
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek/assets/card.png">
+    <meta property="og:url" content="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek&#x2F;2026-11-25_manual.html">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔖</text></svg>">
+    <script>
+        (function () {
+            try {
+                var stored = localStorage.getItem('theme');
+                var theme = stored || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {}
+        })();
+    </script>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar entre tema claro y oscuro" title="Cambiar tema"></button>
+    
+    <article>
+        <nav class="homie"><a href="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek/index.html">inicio</a></nav>
+        <h1>Manual</h1>
+        <div class="meta">
+            <span>Epicteto</span>
+            <span>125</span>
+            <span class="rating">✦✦✦✦✧</span>
+            <p class="date-read">Leído el 2026-11-25</p>
+            <div class="tags">
+                
+                <span>filosofía</span>
+                
+                <span>estoicismo</span>
+                
+                <span>no ficción</span>
+                
+            </div>
+        </div>
+        <hr class="review-divider">
+        <div class="content">
+            <p><em>Esta lectura es parte del ciclo de Aprendizaje Infinito para recuperar tu atención.</em></p>
+<p>Este libro es una recopilación y resumen de las ideas de Epicteto elaborado por su alumno Flavio Arriano. El propósito de la lectura era prepararme para leer la obra en la que se basa:  <em>Disertaciones</em>. La idea detrás de este libro era tener siempre <em>a mano</em> esta serie de preceptos para vivir una buena vida.</p>
+<p>Es un buen punto de entrada al pensamiento de Epicteto, ya que todos sus capítulos van al grano y con poco andamiaje alrededor, haciendo que los preceptos sean muy accesibles.</p>
+<p>Ya que la siguiente lectura fue <em>Disertaciones</em>, a la que podríamos llamar la versión extendida, dejo la reseña en pocas palabras y <a href="./2026-12-02_disertaciones.html">enlazo la de estas</a>.</p>
+
+        </div>
+    </article>
+
+    <hr class="review-divider">
+    <footer class="footer">
+        <p>A no ser que se indique, todo el contenido de estas reseñas está escrito por un humano (yo mismo).</p>
+    </footer>
+    <script>
+        (function () {
+            var root = document.documentElement;
+            var btn = document.getElementById('theme-toggle');
+
+            function currentTheme() {
+                return root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+            }
+
+            function applyIcon(theme) {
+                btn.textContent = theme === 'dark' ? '☀️' : '🌙';
+            }
+
+            applyIcon(currentTheme());
+
+            btn.addEventListener('click', function () {
+                var next = currentTheme() === 'light' ? 'dark' : 'light';
+                root.setAttribute('data-theme', next);
+                try { localStorage.setItem('theme', next); } catch (e) {}
+                applyIcon(next);
+                document.dispatchEvent(new CustomEvent('themechange', { detail: { theme: next } }));
+            });
+        })();
+    </script>
+</body>
+</html>
