@@ -41,7 +41,7 @@
 
             <section class="page-header">
                 <h1>Estadísticas 2026</h1>
-                <p class="stats-subtitle">He reseñado un total de 39 libros en 2026.</p>
+                <p class="stats-subtitle">He reseñado un total de 37 libros en 2026.</p>
             </section>
 
             <!-- ── Publication decade ────────────────────────────────── -->
@@ -96,19 +96,6 @@
                     <li class="leaderboard__row">
                         <div class="leaderboard__header">
                             <span class="leaderboard__rank">3.</span>
-                            <span class="leaderboard__name">Epicteto</span>
-                        </div>
-                        <div class="leaderboard__track">
-                            <div class="leaderboard__bar-wrap">
-                                <div class="leaderboard__bar" style="width: 50%"></div>
-                            </div>
-                            <span class="leaderboard__count">2</span>
-                        </div>
-                    </li>
-                    
-                    <li class="leaderboard__row">
-                        <div class="leaderboard__header">
-                            <span class="leaderboard__rank">4.</span>
                             <span class="leaderboard__name">Miguel de Unamuno</span>
                         </div>
                         <div class="leaderboard__track">
@@ -121,7 +108,7 @@
                     
                     <li class="leaderboard__row">
                         <div class="leaderboard__header">
-                            <span class="leaderboard__rank">5.</span>
+                            <span class="leaderboard__rank">4.</span>
                             <span class="leaderboard__name">Yasunari Kawabata</span>
                         </div>
                         <div class="leaderboard__track">
@@ -134,7 +121,7 @@
                     
                     <li class="leaderboard__row">
                         <div class="leaderboard__header">
-                            <span class="leaderboard__rank">6.</span>
+                            <span class="leaderboard__rank">5.</span>
                             <span class="leaderboard__name">Adrian Tomine</span>
                         </div>
                         <div class="leaderboard__track">
@@ -147,7 +134,7 @@
                     
                     <li class="leaderboard__row">
                         <div class="leaderboard__header">
-                            <span class="leaderboard__rank">7.</span>
+                            <span class="leaderboard__rank">6.</span>
                             <span class="leaderboard__name">Amélie Nothomb</span>
                         </div>
                         <div class="leaderboard__track">
@@ -160,7 +147,7 @@
                     
                     <li class="leaderboard__row">
                         <div class="leaderboard__header">
-                            <span class="leaderboard__rank">8.</span>
+                            <span class="leaderboard__rank">7.</span>
                             <span class="leaderboard__name">Annie Ernaux</span>
                         </div>
                         <div class="leaderboard__track">
@@ -173,7 +160,7 @@
                     
                     <li class="leaderboard__row">
                         <div class="leaderboard__header">
-                            <span class="leaderboard__rank">9.</span>
+                            <span class="leaderboard__rank">8.</span>
                             <span class="leaderboard__name">Antonio Tabucchi</span>
                         </div>
                         <div class="leaderboard__track">
@@ -186,8 +173,21 @@
                     
                     <li class="leaderboard__row">
                         <div class="leaderboard__header">
-                            <span class="leaderboard__rank">10.</span>
+                            <span class="leaderboard__rank">9.</span>
                             <span class="leaderboard__name">Anónimo</span>
+                        </div>
+                        <div class="leaderboard__track">
+                            <div class="leaderboard__bar-wrap">
+                                <div class="leaderboard__bar" style="width: 25%"></div>
+                            </div>
+                            <span class="leaderboard__count">1</span>
+                        </div>
+                    </li>
+                    
+                    <li class="leaderboard__row">
+                        <div class="leaderboard__header">
+                            <span class="leaderboard__rank">10.</span>
+                            <span class="leaderboard__name">Art Spiegelman</span>
                         </div>
                         <div class="leaderboard__track">
                             <div class="leaderboard__bar-wrap">
@@ -206,17 +206,17 @@
     <script>
     (function () {
         // ── Data (rendered once at build time) ───────────────────
-        const pubDecadeLabels = ["100","120","1550","1870","1920","1930","1940","1950","1960","1980","1990","2000","2010","2020"];
-        const pubDecadeCounts = [1,1,1,4,1,3,1,2,2,3,5,5,5,5];
+        const pubDecadeLabels = ["1550","1870","1920","1930","1940","1950","1960","1980","1990","2000","2010","2020"];
+        const pubDecadeCounts = [1,4,1,3,1,2,2,3,5,5,5,5];
         const typeCounts      = [
             26,
-            10,
+            8,
             1,
             0,
             0
         ];
-        const tagLabels = ["memorias","italia","filosofía","estados unidos","en inglés","francia","episodios nacionales","japón","clásico","no ficción","españa","novela"];
-        const tagCounts = [3,3,3,3,3,4,4,5,5,10,11,26];
+        const tagLabels = ["cómic","memorias","italia","estados unidos","en inglés","francia","episodios nacionales","japón","clásico","no ficción","españa","novela"];
+        const tagCounts = [2,3,3,3,3,4,4,5,5,8,11,26];
 
         function isLightTheme() {
             return document.documentElement.getAttribute('data-theme') === 'light';
