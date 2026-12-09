@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerona — Bibliotek</title>
+    
+    <meta name="description" content="Benito Pérez Galdós · 1874">
+    <meta property="og:title" content="Gerona — Bibliotek">
+    <meta property="og:description" content="Benito Pérez Galdós · 1874">
+
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek/assets/card.png">
+    <meta property="og:url" content="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek&#x2F;episodios_nacionales&#x2F;2026-12-09_gerona.html">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔖</text></svg>">
+    <script>
+        (function () {
+            try {
+                var stored = localStorage.getItem('theme');
+                var theme = stored || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {}
+        })();
+    </script>
+    <link rel="stylesheet" href="..&#x2F;index.css">
+</head>
+<body>
+    <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar entre tema claro y oscuro" title="Cambiar tema"></button>
+    
+    <article>
+        <nav class="homie"><a href="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek/index.html">inicio</a></nav>
+        <h1>Gerona</h1>
+        <div class="meta">
+            <span>Benito Pérez Galdós</span>
+            <span>1874</span>
+            <span class="rating">✦✦✦✧✧</span>
+            <p class="date-read">Leído el 2026-12-09</p>
+            <div class="tags">
+                
+                <span>novela</span>
+                
+                <span>españa</span>
+                
+                <span>episodios nacionales</span>
+                
+                <span>clásico</span>
+                
+            </div>
+        </div>
+        <hr class="review-divider">
+        <div class="content">
+            <p>Si <em>Zaragoza</em> me pareció un bache, en <em>Gerona</em> la primera serie vuelve a remontar. Por primera vez, la voz de Gabriel Araceli se echa a un lado para ceder el protagonismo a Andrés Marijuán, otro soldado del Ejército del Centro, quien nos relata su paso por el asedio de Gerona de 1809.</p>
+<p>Tras el revés que supuso Bailén para los de Napoleón, las tropas francesas arrasan ahora con una resistencia española que está lejos de poder llamarse ejército: mal organizada, peor equipada y prácticamente famélica. En las páginas de <em>Gerona</em> vemos al pueblo resistir bajo las órdenes del general Álvarez de Castro, héroe y futuro mártir nacional.</p>
+<p>A diferencia de otras entregas, la narración se centra mucho más en las consecuencias humanas del sitio que en el choque militar entre ambos bandos: del racionamiento se pasa a comer gatos o ratas, hasta rozar el canibalismo cuando aprieta la desesperación. Son pasajes verdaderamente agobiantes que, leídos desde el siglo XXI, llevan a cuestionar el sentido de resistir a toda costa frente a la rendición. Sin embargo, en aquella época el honor y el patriotismo pesaban por encima de todo, y Álvarez de Castro encarnaba la máxima expresión de ese ideal.</p>
+<p>Finalmente, Gerona claudica y los prisioneros españoles son conducidos hacia Francia. Marijuán logra escapar y reincorporarse a las filas, donde vuelve a cruzarse con Gabriel. En los últimos capítulos, a modo de epílogo, retomamos el hilo de Gabriel en un Cádiz que en aquel momento concentraba a todas las figuras de renombre de España, escenario donde se reencuentra con Amaranta.</p>
+<p>He vuelto a disfrutar bastante con la lectura de este episodio nacional, y me quedo con muchas ganas de empezar <em>Cádiz</em>, con Gabriel de nuevo en su línea en busca de Inés, y con las Cortes a punto de formarse.</p>
+
+        </div>
+    </article>
+
+    <hr class="review-divider">
+    <footer class="footer">
+        <p>A no ser que se indique, todo el contenido de estas reseñas está escrito por un humano (yo mismo).</p>
+    </footer>
+    <script>
+        (function () {
+            var root = document.documentElement;
+            var btn = document.getElementById('theme-toggle');
+
+            function currentTheme() {
+                return root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+            }
+
+            function applyIcon(theme) {
+                btn.textContent = theme === 'dark' ? '☀️' : '🌙';
+            }
+
+            applyIcon(currentTheme());
+
+            btn.addEventListener('click', function () {
+                var next = currentTheme() === 'light' ? 'dark' : 'light';
+                root.setAttribute('data-theme', next);
+                try { localStorage.setItem('theme', next); } catch (e) {}
+                applyIcon(next);
+                document.dispatchEvent(new CustomEvent('themechange', { detail: { theme: next } }));
+            });
+        })();
+    </script>
+</body>
+</html>
