@@ -8,7 +8,7 @@ pages: 255
 tags: 
  - "novela"
  - "españa"
- - "clásico"
+ - "clásicos"
 
 ---
 

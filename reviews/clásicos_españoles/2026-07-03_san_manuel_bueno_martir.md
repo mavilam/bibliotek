@@ -7,7 +7,7 @@ rating: 5
 pages: 172
 tags: 
  - "novela"
- - "clásico"
+ - "clásicos"
  - "españa"
 ---
 Ángela, una mujer de alrededor de 50 años, narra la vida de quien fue su faro en la adolescencia y juventud: San Manuel, el párroco de su pueblo. A través de sus recuerdos, nos adentramos en la vida de este y de Valverde de Lucerna, una población marcada por la presencia casi divina de su cura. Lo que comienza siendo algo así como la hagiografía de un santo acaba siendo una exposición de la postura moral con la que Unamuno comulgaba.

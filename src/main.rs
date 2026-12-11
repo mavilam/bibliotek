@@ -82,6 +82,8 @@ struct SectionInfo {
 const BASE_URL: &str = "https://mavilam.github.io/bibliotek";
 // Until 2023 I was not consistent writing up reviews.
 const START_YEAR: u32 = 2023;
+// Folders inside the reviews directory that are not sections (e.g. editor config).
+const IGNORED_FOLDERS: &[&str] = &[".obsidian"];
 
 static OUTPUT_DIR: OnceLock<PathBuf> = OnceLock::new();
 
@@ -121,7 +123,11 @@ fn main() {
 
     let reviews_root = PathBuf::from(input_dir());
     let mut sections_map: HashMap<PathBuf, Vec<PathBuf>> = HashMap::new();
-    for entry in WalkDir::new(&reviews_root) {
+    let walker = WalkDir::new(&reviews_root).into_iter().filter_entry(|e| {
+        !(e.file_type().is_dir()
+            && IGNORED_FOLDERS.contains(&e.file_name().to_string_lossy().as_ref()))
+    });
+    for entry in walker {
         match entry {
             Ok(entry) => {
                 let path = entry.path();

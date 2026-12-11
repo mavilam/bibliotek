@@ -8,7 +8,7 @@ pages: 544
 tags: 
  - "novela"
  - "españa"
- - "clásico"
+ - "clásicos"
 ---
 
 Durante algo más de dos meses, he dedicado parte de mi tiempo de lectura a Fortunata y Jacinta, una de las grandes obras de Benito Pérez Galdós. No he tardado tanto por su extensión, sino porque no quería que acabara.. Ahora, puedo decir que es mucho más que una novela; es un mapa de la sociedad española del siglo XIX, una exploración de la psicología de sus personajes y una declaración de amor a Madrid. 

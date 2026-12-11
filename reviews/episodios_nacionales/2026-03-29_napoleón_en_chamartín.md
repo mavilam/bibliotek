@@ -8,7 +8,7 @@ pages: 192
 tags: 
  - "episodios nacionales"
  - "novela"
- - "clásico"
+ - "clásicos"
  - "espana"
 ---
 

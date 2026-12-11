@@ -7,7 +7,7 @@ rating: 4
 pages: 193
 tags: 
  - "episodios nacionales"
- - "clásico"
+ - "clásicos"
  - "españa"
  - "novela"
 ---

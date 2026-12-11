@@ -7,7 +7,7 @@ rating: 5
 pages: 55
 tags: 
  - "novela"
- - "clásico"
+ - "clásicos"
  - "españa"
  
 ---
