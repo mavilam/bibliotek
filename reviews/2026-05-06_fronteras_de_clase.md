@@ -1,12 +1,13 @@
 ---
-title: "Fronteras de clase"
-author: "Lea Ypi"
+title: Fronteras de clase
+author: Lea Ypi
 year_published: 2025
 date_read: 2026-05-06
 rating: 0
 pages: 96
-tags: 
- - "no ficción"
+tags:
+  - no ficción
+  - filosofía
 ---
 _Fronteras de clase_ es una recopilación de tres publicaciones académicas de la autora publicados bajo el formato *Cuadernos Anagrama*. Al ser tres trabajos independientes, pero vertebrados sobre el mismo tema, en ocasiones se siente que la autora repite ideas ya explicadas en capítulos anteriores.
 
