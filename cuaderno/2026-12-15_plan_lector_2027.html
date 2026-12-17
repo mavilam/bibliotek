@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan lector 2027 — Bibliotek</title>
+    
+    <meta name="description" content="Menos libros, más largos y más variados">
+    <meta property="og:title" content="Plan lector 2027 — Bibliotek">
+    <meta property="og:description" content="Menos libros, más largos y más variados">
+
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek/assets/card.png">
+    <meta property="og:url" content="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek&#x2F;cuaderno&#x2F;2026-12-15_plan_lector_2027.html">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔖</text></svg>">
+    <script>
+        (function () {
+            try {
+                var stored = localStorage.getItem('theme');
+                var theme = stored || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {}
+        })();
+    </script>
+    <link rel="stylesheet" href="..&#x2F;index.css">
+</head>
+<body>
+    <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar entre tema claro y oscuro" title="Cambiar tema"></button>
+    
+    <article>
+        <nav class="homie"><a href="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek/index.html">inicio</a> / <a href="./index.html">Cuaderno de notas</a></nav>
+        <h1>Plan lector 2027</h1>
+        <div class="meta">
+            
+            <p class="section-topic">Menos libros, más largos y más variados</p>
+            
+            <p class="date-read">2026-12-15</p>
+            
+        </div>
+        <hr class="review-divider">
+        <div class="content">
+            <p>El 2026 fue el primer año en el que me hice una planificación de mis lecturas. En mi cabeza no rondaban títulos específicos sino tipos de libros. Iba a leer cada mes un libro de filosofía, un Episodio Nacional, un poemario y uno de estos tenía que ser en inglés. Todo añadido a mi intención de leer más clásicos españoles. Como todo plan excesivamente estructurado que se elabora para dar inicio a una nueva etapa fracasó. No diría que estrepitosamente, pero falló.</p>
+<p>Este 2026 he etiquetado 6 libros leídos como que podrían marcarse como filosofía, leí 5 Episodios Nacionales, 4 libros en inglés y únicamente 2 poemarios. Está lejos de ser lo que planeé, pero es un comienzo.</p>
+<p>Para 2027 mis intenciones van a ser similares, pero el acercamiento bastante diferente.</p>
+<ul>
+<li>Estoy en el club de lectura de <em>Aprendizaje infinito</em>, donde casi todos los libros seleccionados se pueden considerar filosofía, de aquí vinieron Textos selectos de Simone Weil, Disertaciones y Manual de Epicteto; por lo que este género lo voy a delegar a los elegidos en el club de lectura.</li>
+<li>A los clásicos españoles los voy a acompañar con clásicos universales; aunque esto sí lo he cumplido en 2026. Aquí entra el club de lectura que voy a hacer en 2027 con Sandra.</li>
+<li>En cuanto al inglés voy a seguir una regla: si el libro es no ficción o cómic, lo leo en inglés; con la excepción de si el autor es de nacionalidad española.</li>
+<li>La poesía es mi gran falta. Para no volver a fallar, voy a enfocarme en poemarios y, para empezar, a leer poemas sueltos, nada de querer leer un libro de principio a fin.</li>
+<li>Episodios Nacionales a gusto, cuando me apetezca leeré alguno, que me suelen venir bien para refrescarme o cuando echo de menos a mi querido Galdós.</li>
+</ul>
+<p>Entre todas estas pautas, quiero apuntar a leer menos libros pero más largos. La intención es penalizar el gesto del cambio constante, quiero estar inmerso en una obra durante semanas.</p>
+<p>La intención detrás de esto es ampliar mis horizontes lectores y disfrutar de lecturas que fuercen a mi mente a pensar el mundo desde perspectivas que no sean tan habituales para mí.</p>
+
+        </div>
+    </article>
+
+    <hr class="review-divider">
+    <footer class="footer">
+        <p>A no ser que se indique, todo el contenido de estas reseñas está escrito por un humano (yo mismo).</p>
+    </footer>
+    <script>
+        (function () {
+            var root = document.documentElement;
+            var btn = document.getElementById('theme-toggle');
+
+            function currentTheme() {
+                return root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+            }
+
+            function applyIcon(theme) {
+                btn.textContent = theme === 'dark' ? '☀️' : '🌙';
+            }
+
+            applyIcon(currentTheme());
+
+            btn.addEventListener('click', function () {
+                var next = currentTheme() === 'light' ? 'dark' : 'light';
+                root.setAttribute('data-theme', next);
+                try { localStorage.setItem('theme', next); } catch (e) {}
+                applyIcon(next);
+                document.dispatchEvent(new CustomEvent('themechange', { detail: { theme: next } }));
+            });
+        })();
+    </script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senderos — Bibliotek</title>
+    
+    <meta name="description" content="Recorridos temáticos de lectura por Miguel Ávila Monroy">
+    <meta property="og:title" content="Senderos — Bibliotek">
+    <meta property="og:description" content="Recorridos temáticos de lectura por Miguel Ávila Monroy">
+
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek/assets/card.png">
+    <meta property="og:url" content="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek&#x2F;senderos.html">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔖</text></svg>">
+    <script>
+        (function () {
+            try {
+                var stored = localStorage.getItem('theme');
+                var theme = stored || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {}
+        })();
+    </script>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar entre tema claro y oscuro" title="Cambiar tema"></button>
+    
+    <main>
+        <nav class="homie"><a href="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek/index.html">inicio</a></nav>
+        <header class="page-header">
+            <h1>Senderos</h1>
+            <p class="section-topic">Recorridos temáticos que sigo para dar sentido a mis lecturas y elegir los siguientes libros.</p>
+        </header>
+        <section class="section-groups">
+            
+            <article class="section-block">
+                <h3><a href=".&#x2F;clásicos_españoles&#x2F;index.html">Clásicos Españoles</a></h3>
+                
+                <p class="section-topic">Grandes obras de la literatura española</p>
+                
+            </article>
+            
+            <article class="section-block">
+                <h3><a href=".&#x2F;clásicos_universales&#x2F;index.html">Clásicos Universales</a></h3>
+                
+                <p class="section-topic">Grandes obras de la literatura universal</p>
+                
+            </article>
+            
+            <article class="section-block">
+                <h3><a href=".&#x2F;episodios_nacionales&#x2F;index.html">Episodios Nacionales</a></h3>
+                
+                <p class="section-topic">Benito Pérez Galdós y el Siglo XIX español</p>
+                
+            </article>
+            
+        </section>
+    </main>
+
+    <hr class="review-divider">
+    <footer class="footer">
+        <p>A no ser que se indique, todo el contenido de estas reseñas está escrito por un humano (yo mismo).</p>
+    </footer>
+    <script>
+        (function () {
+            var root = document.documentElement;
+            var btn = document.getElementById('theme-toggle');
+
+            function currentTheme() {
+                return root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+            }
+
+            function applyIcon(theme) {
+                btn.textContent = theme === 'dark' ? '☀️' : '🌙';
+            }
+
+            applyIcon(currentTheme());
+
+            btn.addEventListener('click', function () {
+                var next = currentTheme() === 'light' ? 'dark' : 'light';
+                root.setAttribute('data-theme', next);
+                try { localStorage.setItem('theme', next); } catch (e) {}
+                applyIcon(next);
+                document.dispatchEvent(new CustomEvent('themechange', { detail: { theme: next } }));
+            });
+        })();
+    </script>
+</body>
+</html>

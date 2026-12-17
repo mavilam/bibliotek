@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tintín en América — Bibliotek</title>
+    
+    <meta name="description" content="Hergé · 1932">
+    <meta property="og:title" content="Tintín en América — Bibliotek">
+    <meta property="og:description" content="Hergé · 1932">
+
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek/assets/card.png">
+    <meta property="og:url" content="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek&#x2F;2026-12-16_tintin_en_america.html">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔖</text></svg>">
+    <script>
+        (function () {
+            try {
+                var stored = localStorage.getItem('theme');
+                var theme = stored || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) {}
+        })();
+    </script>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar entre tema claro y oscuro" title="Cambiar tema"></button>
+    
+    <article>
+        <nav class="homie"><a href="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek/index.html">inicio</a></nav>
+        <h1>Tintín en América</h1>
+        <div class="meta">
+            <span>Hergé</span>
+            <span>1932</span>
+            <span class="rating">✦✦✧✧✧</span>
+            <p class="date-read">Leído el 2026-12-16</p>
+            <div class="tags">
+                
+                <span>cómic</span>
+                
+                <span>bélgica</span>
+                
+            </div>
+        </div>
+        <hr class="review-divider">
+        <div class="content">
+            <p>He retomado mi olvidada cruzada por entrar en el mundo de Tintín. <em>Tintín en el Congo</em> no me dejó un buen sabor de boca: buscaba el Tintín más maduro y encontré uno todavía un poco verde y bastante racista. Investigando un poco, descubrí que ese cambio de madurez se empieza a notar en <em>Los cigarros del faraón</em>, así que fui a buscarlo a la biblioteca. Encontré un volumen recopilatorio que incluye <em>Tintín en América</em>, <em>Los cigarros del faraón</em> y <em>El loto azul</em>. Decidí no saltarme ninguno y empezar por <em>Tintín en América</em>.</p>
+<p>Esta entrega tiene casi los mismos problemas que su viaje al Congo: Tintín se ve envuelto en múltiples líos que involucran a distintos habitantes de Estados Unidos, empezando por la mafia de Chicago para pasar luego a los nativos americanos. Ninguno de los enredos tiene un trasfondo muy interesante y el enfoque sigue siendo bastante racista, pero la trama sí deja algunos detalles que se salvan: los nativos no son retratados como idiotas, sino que son engañados por la mafia para luchar contra Tintín. Además, cuando se encuentra petróleo, se muestra cómo los hombres poderosos ofrecen cantidades nada despreciables de dinero a Tintín por las tierras, pero en cuanto descubren que pertenecen a los nativos, se las expropian rápidamente.</p>
+<p>En conclusión, todavía no he encontrado al Tintín maduro; esta entrega es principalmente una historia cómica para niños. Seguiré buscando en <em>Los cigarros del faraón</em>.</p>
+
+        </div>
+    </article>
+
+    <hr class="review-divider">
+    <footer class="footer">
+        <p>A no ser que se indique, todo el contenido de estas reseñas está escrito por un humano (yo mismo).</p>
+    </footer>
+    <script>
+        (function () {
+            var root = document.documentElement;
+            var btn = document.getElementById('theme-toggle');
+
+            function currentTheme() {
+                return root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+            }
+
+            function applyIcon(theme) {
+                btn.textContent = theme === 'dark' ? '☀️' : '🌙';
+            }
+
+            applyIcon(currentTheme());
+
+            btn.addEventListener('click', function () {
+                var next = currentTheme() === 'light' ? 'dark' : 'light';
+                root.setAttribute('data-theme', next);
+                try { localStorage.setItem('theme', next); } catch (e) {}
+                applyIcon(next);
+                document.dispatchEvent(new CustomEvent('themechange', { detail: { theme: next } }));
+            });
+        })();
+    </script>
+</body>
+</html>

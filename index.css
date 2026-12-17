@@ -193,6 +193,7 @@ main {
     margin-bottom: 1rem;
 }
 
+.section-block h2,
 .section-block h3 {
     margin-top: 0;
     margin-bottom: 0.35rem;
