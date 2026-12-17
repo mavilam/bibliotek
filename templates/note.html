@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block title %}{{ title }} — Bibliotek{% endblock %}
+
+{% block meta %}
+    <meta name="description" content="{{ topic }}">
+    <meta property="og:title" content="{{ title }} — Bibliotek">
+    <meta property="og:description" content="{{ topic }}">
+{% endblock %}
+
+{% block og_type %}article{% endblock %}
+
+{% block body %}
+    <article>
+        <nav class="homie"><a href="{{ base_url }}/index.html">inicio</a> / <a href="./index.html">{{ section_title }}</a></nav>
+        <h1>{{ title }}</h1>
+        <div class="meta">
+            {% if topic %}
+            <p class="section-topic">{{ topic }}</p>
+            {% endif %}
+            <p class="date-read">{{ date }}</p>
+            {% if tags %}
+            <div class="tags">
+                {% for tag in tags %}
+                <span>{{ tag }}</span>
+                {% endfor %}
+            </div>
+            {% endif %}
+        </div>
+        <hr class="review-divider">
+        <div class="content">
+            {{ content | safe }}
+        </div>
+    </article>
+{% endblock %}

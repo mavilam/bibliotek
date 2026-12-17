@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block title %}{{ title }} — Bibliotek{% endblock %}
+
+{% block meta %}
+    <meta name="description" content="{{ topic }}">
+    <meta property="og:title" content="{{ title }} — Bibliotek">
+    <meta property="og:description" content="{{ topic }}">
+{% endblock %}
+
+{% block body %}
+    <main>
+        <nav class="homie"><a href="{{ base_url }}/index.html">inicio</a></nav>
+        <section class="section-block">
+            <h1>{{ title }}</h1>
+            {% if topic %}
+            <p class="section-topic">{{ topic }}</p>
+            {% endif %}
+
+            {% if content %}
+            <div class="content">
+                {{ content | safe }}
+            </div>
+            {% endif %}
+
+            {% if notes %}
+            <div class="book-list">
+                {% for note in notes %}
+                <figure class="book-item">
+                    <span class="book-title"><a href="./{{ note.filename }}">{{ note.title }}</a></span>
+                    {% if note.topic %}
+                    <span class="book-author">{{ note.topic }}</span>
+                    {% endif %}
+                    <span class="book-date">{{ note.date }}</span>
+                </figure>
+                {% endfor %}
+            </div>
+            {% endif %}
+        </section>
+    </main>
+{% endblock %}

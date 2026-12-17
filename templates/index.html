@@ -16,22 +16,25 @@
                 {{ content | safe }}
             </div>
         </header>
-        <section class="all-reviews-link">
-            <h2>Reseñas</h2>
-            <a href="./all_reviews.html">Todas las reseñas</a>
-        </section>
         <section class="section-groups">
-        {% if sections %}
-            <h2>Senderos</h2>
-            {% for section in sections %}
             <article class="section-block">
-                <h3><a href="{{ section.path }}">{{ section.name }}</a></h3>
+                <h2><a href="./all_reviews.html">Reseñas</a></h2>
+                <p class="section-topic">Todas las reseñas ordenadas por año</p>
+            </article>
+            {% if has_senderos %}
+            <article class="section-block">
+                <h2><a href="./senderos.html">Senderos</a></h2>
+                <p class="section-topic">Recorridos temáticos de lectura</p>
+            </article>
+            {% endif %}
+            {% for section in writing_sections %}
+            <article class="section-block">
+                <h2><a href="{{ section.path }}">{{ section.name }}</a></h2>
                 {% if section.topic %}
                 <p class="section-topic">{{ section.topic }}</p>
                 {% endif %}
             </article>
             {% endfor %}
-        {% endif %}
         </section>
     </main>
 {% endblock %}

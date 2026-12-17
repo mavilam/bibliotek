@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block title %}Senderos — Bibliotek{% endblock %}
+
+{% block meta %}
+    <meta name="description" content="Recorridos temáticos de lectura por Miguel Ávila Monroy">
+    <meta property="og:title" content="Senderos — Bibliotek">
+    <meta property="og:description" content="Recorridos temáticos de lectura por Miguel Ávila Monroy">
+{% endblock %}
+
+{% block body %}
+    <main>
+        <nav class="homie"><a href="{{ base_url }}/index.html">inicio</a></nav>
+        <header class="page-header">
+            <h1>Senderos</h1>
+            <p class="section-topic">Recorridos temáticos que sigo para dar sentido a mis lecturas y elegir los siguientes libros.</p>
+        </header>
+        <section class="section-groups">
+            {% for section in sections %}
+            <article class="section-block">
+                <h3><a href="{{ section.path }}">{{ section.name }}</a></h3>
+                {% if section.topic %}
+                <p class="section-topic">{{ section.topic }}</p>
+                {% endif %}
+            </article>
+            {% endfor %}
+        </section>
+    </main>
+{% endblock %}
