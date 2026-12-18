@@ -15,10 +15,10 @@
         <nav class="homie"><a href="{{ base_url }}/index.html">inicio</a> / <a href="./index.html">{{ section_title }}</a></nav>
         <h1>{{ title }}</h1>
         <div class="meta">
+            <p class="date-read">{{ date }}</p>
             {% if topic %}
             <p class="section-topic">{{ topic }}</p>
             {% endif %}
-            <p class="date-read">{{ date }}</p>
             {% if tags %}
             <div class="tags">
                 {% for tag in tags %}
@@ -27,7 +27,6 @@
             </div>
             {% endif %}
         </div>
-        <hr class="review-divider">
         <div class="content">
             {{ content | safe }}
         </div>
