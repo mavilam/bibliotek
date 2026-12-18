@@ -1,38 +1,42 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Plan lector 2027 — Bibliotek</title>
     
-    <meta name="description" content="Menos libros, más largos y más variados">
+    <meta name="description" content="Cómo planteo mi 2027 después de fracasar parcialmente en 2026">
     <meta property="og:title" content="Plan lector 2027 — Bibliotek">
-    <meta property="og:description" content="Menos libros, más largos y más variados">
+    <meta property="og:description" content="Cómo planteo mi 2027 después de fracasar parcialmente en 2026">
 
     <meta property="og:type" content="article">
     <meta property="og:image" content="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek/assets/card.png">
     <meta property="og:url" content="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek&#x2F;cuaderno&#x2F;2026-12-15_plan_lector_2027.html">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔖</text></svg>">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔖</text></svg>">
     <script>
         (function () {
             try {
                 var stored = localStorage.getItem('theme');
                 var theme = stored || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
                 document.documentElement.setAttribute('data-theme', theme);
-            } catch (e) {}
+            } catch (e) { }
         })();
     </script>
     <link rel="stylesheet" href="..&#x2F;index.css">
 </head>
+
 <body>
-    <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar entre tema claro y oscuro" title="Cambiar tema"></button>
+    <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar entre tema claro y oscuro"
+        title="Cambiar tema"></button>
     
     <article>
         <nav class="homie"><a href="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek/index.html">inicio</a> / <a href="./index.html">Cuaderno de notas</a></nav>
         <h1>Plan lector 2027</h1>
         <div class="meta">
             
-            <p class="section-topic">Menos libros, más largos y más variados</p>
+            <p class="section-topic">Cómo planteo mi 2027 después de fracasar parcialmente en 2026</p>
             
             <p class="date-read">2026-12-15</p>
             
@@ -50,14 +54,15 @@
 <li>Episodios Nacionales a gusto, cuando me apetezca leeré alguno, que me suelen venir bien para refrescarme o cuando echo de menos a mi querido Galdós.</li>
 </ul>
 <p>Entre todas estas pautas, quiero apuntar a leer menos libros pero más largos. La intención es penalizar el gesto del cambio constante, quiero estar inmerso en una obra durante semanas.</p>
-<p>La intención detrás de esto es ampliar mis horizontes lectores y disfrutar de lecturas que fuercen a mi mente a pensar el mundo desde perspectivas que no sean tan habituales para mí.</p>
+<p>Hay un par de intenciones detrás de esto. La primera es es ampliar horizontes; cuanto más lees, cuanto más conoces, más lazos eres capaz de tender entre diferentes disciplinas, autores, géneros... por lo tanto más disfrutas. Quiero alimentar mi curiosidad para sentir una alegría casi infantil cuando una dos puntos aparentemente lejanos. La segunda es disfrutar de lecturas que fuercen a mi mente a pensar el mundo desde perspectivas que no sean tan habituales para mí. En un mundo que amenaza con la homogeneización y donde nos vemos encerrados cada vez más en burbujas, quiero explotar la mía. O al menos hacerla más grande.</p>
 
         </div>
     </article>
 
     <hr class="review-divider">
     <footer class="footer">
-        <p>A no ser que se indique, todo el contenido de estas reseñas está escrito por un humano (yo mismo).</p>
+        <p>A no ser que se indique, todo lo escrito en este rincón de internet sale de la mente de un humano (yo mismo).
+        </p>
     </footer>
     <script>
         (function () {
@@ -77,11 +82,12 @@
             btn.addEventListener('click', function () {
                 var next = currentTheme() === 'light' ? 'dark' : 'light';
                 root.setAttribute('data-theme', next);
-                try { localStorage.setItem('theme', next); } catch (e) {}
+                try { localStorage.setItem('theme', next); } catch (e) { }
                 applyIcon(next);
                 document.dispatchEvent(new CustomEvent('themechange', { detail: { theme: next } }));
             });
         })();
     </script>
 </body>
+
 </html>
