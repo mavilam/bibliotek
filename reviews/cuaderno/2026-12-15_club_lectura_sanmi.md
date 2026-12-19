@@ -14,7 +14,7 @@ Al ser clásicos, la edición elegida es muy importante, por lo que he hecho una
 * **Edición:** Alba Editorial (trad. José Luis López Muñoz)
 * **Extensión**: ~380 páginas.
 * **Por qué lo elegimos:** punto de partida cómodo para los dos
-### 2. Marzo: Abril: *En la bahía*, Katherine Mansfield (1922)
+### 2. Marzo - Abril: *En la bahía*, Katherine Mansfield (1922)
 * **Edición:** Trotalibros Editorial (trad. Natalia González de la Llana)
 * **Extensión**: ~120 páginas (selección de relatos: *En la bahía*, *Fiesta en el jardín*, *Felicidad* 1918, *La señorita Brill* 1920).
 * **Por qué lo elegimos:** Recomendada varias veces en *Punzadas Sonoras* y comparada habitualmente con Jane Austen por su mirada afilada sobre las convenciones sociales y accesible en formato breve. Mansfield retrata la intimidad de personajes que aparentan llevar vidas plácidas y respetables mientras esconden frustraciones o deseos prohibidos.
@@ -33,5 +33,6 @@ Al ser clásicos, la edición elegida es muy importante, por lo que he hecho una
 ### 6. Noviembre - Diciembre: *Entre visillos*, Carmen Martín Gaite (1957)
 * **Edición:** Ediciones Destino (*Áncora y Delfín*)
 * **Extensión**: ~260 páginas.
-* **Por qué lo elegimos:** Cerraremos el año con una de las mejores autoras españolas del siglo XX. Funciona casi como una "Jane Austen" de la posguerra española: una novela muy cercana, que retrata con enorme la presión social sobre la mujer y la lucha por mantener una voz propia tras los visillos.
+* **Por qué lo elegimos:** Cerraremos el año con una de las autoras españolas más importantes del siglo XX. Funciona casi como una "Jane Austen" de la posguerra española: una novela muy cercana, que retrata con enorme la presión social sobre la mujer y la lucha por mantener una voz propia tras los visillos.
 
+Veremos qué puertas abren y si somos capaces de cruzarlas.
