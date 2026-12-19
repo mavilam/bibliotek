@@ -17,75 +17,75 @@
 
 :root {
     /* — Tokens (dark theme, default) — */
-    --bg:                   #131414;
-    --bg-2:                 #1a1b1c;
-    --ui:                   #1e2e2a;
-    --ui-2:                 #3c5750;
-    --ui-3:                 #3a4a46;
-    --tx-3:                 #648c81;
-    --tx-2:                 #8abfb0;
-    --tx:                   #d4fff0;
-    --accent:               #d4a017;
-    --accent-hover:         #e6b830;
-    --accent-2:             #2a6048;
+    --bg: #131414;
+    --bg-2: #1a1b1c;
+    --ui: #1e2e2a;
+    --ui-2: #3c5750;
+    --ui-3: #3a4a46;
+    --tx-3: #648c81;
+    --tx-2: #8abfb0;
+    --tx: #d4fff0;
+    --accent: #d4a017;
+    --accent-hover: #e6b830;
+    --accent-2: #2a6048;
 
-    --font-content:   -apple-system, BlinkMacSystemFont, "Inter", "IBM Plex Sans", "Segoe UI", Helvetica, Arial, sans-serif;
-    --txt-normal:     1rem;
-    --txt-big:        1.35rem;
-    --txt-small:      0.875rem;
-    --txt-tiny:       0.8rem;
-    --txt-title:      clamp(1.65rem, 1.35rem + 0.75vw, 2.1rem);
+    --font-content: -apple-system, BlinkMacSystemFont, "Inter", "IBM Plex Sans", "Segoe UI", Helvetica, Arial, sans-serif;
+    --txt-normal: 1rem;
+    --txt-big: 1.35rem;
+    --txt-small: 0.875rem;
+    --txt-tiny: 0.8rem;
+    --txt-title: clamp(1.65rem, 1.35rem + 0.75vw, 2.1rem);
 
-    --content-width:  37em;
+    --content-width: 37em;
 }
 
 :root[data-theme="light"] {
     /* — Tokens (light theme) — Flexoki's standard light palette. */
-    --bg:                   #FFFCF0;
-    --bg-2:                 #F2F0E5;
-    --ui:                   #E6E4D9;
-    --ui-2:                 #DAD8CE;
-    --ui-3:                 #CECDC3;
-    --tx-3:                 #B7B5AC;
-    --tx-2:                 #6F6E69;
-    --tx:                   #100F0F;
-    --accent:               #AD8301;
-    --accent-hover:         #8E6B01;
-    --accent-2:             #24837B;
+    --bg: #FFFCF0;
+    --bg-2: #F2F0E5;
+    --ui: #E6E4D9;
+    --ui-2: #DAD8CE;
+    --ui-3: #CECDC3;
+    --tx-3: #B7B5AC;
+    --tx-2: #6F6E69;
+    --tx: #100F0F;
+    --accent: #AD8301;
+    --accent-hover: #8E6B01;
+    --accent-2: #24837B;
 
     /* Flexoki syntax-highlighting palette — 300 grade (light theme charts only) */
-    --syn-re:               #E8705F;
-    --syn-or:               #EC8B49;
-    --syn-ye:               #DFB431;
-    --syn-gr:               #A0AF54;
-    --syn-cy:               #5ABDAC;
-    --syn-bl:               #66A0C8;
-    --syn-pu:               #A699D0;
-    --syn-ma:               #E47DA8;
+    --syn-re: #E8705F;
+    --syn-or: #EC8B49;
+    --syn-ye: #DFB431;
+    --syn-gr: #A0AF54;
+    --syn-cy: #5ABDAC;
+    --syn-bl: #66A0C8;
+    --syn-pu: #A699D0;
+    --syn-ma: #E47DA8;
 }
 
 @media (prefers-color-scheme: light) {
     :root:not([data-theme]) {
-        --bg:               #FFFCF0;
-        --bg-2:             #F2F0E5;
-        --ui:               #E6E4D9;
-        --ui-2:             #DAD8CE;
-        --ui-3:             #CECDC3;
-        --tx-3:             #B7B5AC;
-        --tx-2:             #6F6E69;
-        --tx:               #100F0F;
-        --accent:           #AD8301;
-        --accent-hover:     #8E6B01;
-        --accent-2:         #24837B;
+        --bg: #FFFCF0;
+        --bg-2: #F2F0E5;
+        --ui: #E6E4D9;
+        --ui-2: #DAD8CE;
+        --ui-3: #CECDC3;
+        --tx-3: #B7B5AC;
+        --tx-2: #6F6E69;
+        --tx: #100F0F;
+        --accent: #AD8301;
+        --accent-hover: #8E6B01;
+        --accent-2: #24837B;
 
-        --syn-re:           #E8705F;
-        --syn-or:           #EC8B49;
-        --syn-ye:           #DFB431;
-        --syn-gr:           #A0AF54;
-        --syn-cy:           #5ABDAC;
-        --syn-bl:           #66A0C8;
-        --syn-pu:           #A699D0;
-        --syn-ma:           #E47DA8;
+        --syn-re: #E8705F;
+        --syn-or: #EC8B49;
+        --syn-ye: #DFB431;
+        --syn-gr: #A0AF54;
+        --syn-cy: #5ABDAC;
+        --syn-bl: #66A0C8;
+        --syn-pu: #A699D0;
+        --syn-ma: #E47DA8;
     }
 }
 
@@ -108,7 +108,7 @@ body {
     font-size: clamp(1rem, 0.94rem + 0.25vw, 1.125rem);
     max-width: var(--content-width);
     margin: 0 auto;
-    padding: 2.5rem 1.5rem 6rem;
+    padding: 2.5rem 1.5rem 3rem;
     line-height: 1.55;
     color: var(--tx);
     -webkit-font-smoothing: antialiased;
@@ -129,7 +129,7 @@ b {
     margin-bottom: 2.5rem;
 }
 
-main > .homie {
+main>.homie {
     margin-bottom: 1.25rem;
 }
 
@@ -363,7 +363,7 @@ blockquote p:last-child {
     margin-top: 1rem;
 }
 
-article > .content {
+article>.content {
     margin-top: 0;
 }
 
@@ -377,12 +377,12 @@ article > .content {
 }
 
 .content h3 {
-    margin-top: 1.75em;
+    margin-top: 1.25em;
     margin-bottom: 0.45em;
 }
 
-.content h1 + h2,
-.content h2 + h3 {
+.content h1+h2,
+.content h2+h3 {
     margin-top: 0.9em;
 }
 
@@ -431,10 +431,10 @@ article > .content {
 hr.review-divider {
     border: none;
     border-top: 1px solid var(--ui);
-    margin: 3.5rem 0 1.25rem;
+    margin: 2rem 0 1.25rem;
 }
 
-article > hr.review-divider {
+article>hr.review-divider {
     margin: 0 0 1.75rem;
 }
 
