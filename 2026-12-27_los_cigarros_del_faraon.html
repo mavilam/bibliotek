@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Los cigarros del faraón — Bibliotek</title>
+    
+    <meta name="description" content="Hergé · 1934">
+    <meta property="og:title" content="Los cigarros del faraón — Bibliotek">
+    <meta property="og:description" content="Hergé · 1934">
+
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek/assets/card.png">
+    <meta property="og:url" content="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek&#x2F;2026-12-27_los_cigarros_del_faraon.html">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔖</text></svg>">
+    <script>
+        (function () {
+            try {
+                var stored = localStorage.getItem('theme');
+                var theme = stored || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) { }
+        })();
+    </script>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar entre tema claro y oscuro"
+        title="Cambiar tema"></button>
+    
+    <article>
+        <nav class="homie"><a href="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek/index.html">inicio</a></nav>
+        <h1>Los cigarros del faraón</h1>
+        <div class="meta">
+            <span>Hergé</span>
+            <span>1934</span>
+            <span class="rating">✦✦✦✦✧</span>
+            <p class="date-read">Leído el 2026-12-27</p>
+            <div class="tags">
+                
+                <span>cómic</span>
+                
+                <span>bélgica</span>
+                
+            </div>
+        </div>
+        <hr class="review-divider">
+        <div class="content">
+            <p>En Los Cigarros del Faraón hay por primera vez atisbos del Tintín del que todo el mundo está enamorado. La mejora respecto a las anteriores entregas es abismal y parece sentar las bases de lo que será la saga.</p>
+<p>Viajando en un crucero hacia Oriente, Tintín se encuentra con el egiptólogo Sophocles Sarcophagus, quien le comenta su investigación sobre la tumba del faraón Kih-Oskh. Tintín se une al doctor en su búsqueda sobre el terreno y, dentro del sepulcro, encuentra unos curiosos puros con el símbolo del faraón.</p>
+<p>Para empezar, en esta entrega sí hay un hilo conductor que vertebra toda la historia. Atrás queda el ir saltando de un enredo a otro para hacer avanzar el tomo, lo que no solo mejora la lectura, al tener un conflicto central que resolver, sino que convierte la historia en una aventura de misterio.</p>
+<p>Hay mucho más respeto por el entorno donde se desarrolla la historia. No hay trazas del racismo que se encontraban en las anteriores, al contrario, las viñetas de Egipto y de la India están dibujadas con mucho cariño y detalle, y el acercamiento a sus habitantes se hace desde el interés por sus culturas.</p>
+<p>Por último, incluir nuevos personajes con carisma y peso en la trama más allá de Tintín, como Rastapopoulos, los detectives Thomson y Thompson y el doctor Sophocles Sarcophagus, enriquece la narración.</p>
+<p>En definitiva, una aventura divertida con sus toques de humor donde la saga va perfilando la identidad que la llevó al éxito.</p>
+
+        </div>
+    </article>
+
+    <hr class="review-divider">
+    <footer class="footer">
+        <p>A no ser que se indique, todo lo escrito en este rincón de internet sale de la mente de un humano (yo mismo).
+        </p>
+    </footer>
+    <script>
+        (function () {
+            var root = document.documentElement;
+            var btn = document.getElementById('theme-toggle');
+
+            function currentTheme() {
+                return root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+            }
+
+            function applyIcon(theme) {
+                btn.textContent = theme === 'dark' ? '☀️' : '🌙';
+            }
+
+            applyIcon(currentTheme());
+
+            btn.addEventListener('click', function () {
+                var next = currentTheme() === 'light' ? 'dark' : 'light';
+                root.setAttribute('data-theme', next);
+                try { localStorage.setItem('theme', next); } catch (e) { }
+                applyIcon(next);
+                document.dispatchEvent(new CustomEvent('themechange', { detail: { theme: next } }));
+            });
+        })();
+    </script>
+</body>
+
+</html>

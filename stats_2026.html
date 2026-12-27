@@ -45,7 +45,7 @@
 
             <section class="page-header">
                 <h1>Estadísticas 2026</h1>
-                <p class="stats-subtitle">He reseñado un total de 45 libros en 2026.</p>
+                <p class="stats-subtitle">He reseñado un total de 46 libros en 2026.</p>
             </section>
 
             <!-- ── Publication decade ────────────────────────────────── -->
@@ -113,7 +113,7 @@
                     <li class="leaderboard__row">
                         <div class="leaderboard__header">
                             <span class="leaderboard__rank">4.</span>
-                            <span class="leaderboard__name">Miguel de Unamuno</span>
+                            <span class="leaderboard__name">Hergé</span>
                         </div>
                         <div class="leaderboard__track">
                             <div class="leaderboard__bar-wrap">
@@ -126,7 +126,7 @@
                     <li class="leaderboard__row">
                         <div class="leaderboard__header">
                             <span class="leaderboard__rank">5.</span>
-                            <span class="leaderboard__name">Yasunari Kawabata</span>
+                            <span class="leaderboard__name">Miguel de Unamuno</span>
                         </div>
                         <div class="leaderboard__track">
                             <div class="leaderboard__bar-wrap">
@@ -139,6 +139,19 @@
                     <li class="leaderboard__row">
                         <div class="leaderboard__header">
                             <span class="leaderboard__rank">6.</span>
+                            <span class="leaderboard__name">Yasunari Kawabata</span>
+                        </div>
+                        <div class="leaderboard__track">
+                            <div class="leaderboard__bar-wrap">
+                                <div class="leaderboard__bar" style="width: 40%"></div>
+                            </div>
+                            <span class="leaderboard__count">2</span>
+                        </div>
+                    </li>
+                    
+                    <li class="leaderboard__row">
+                        <div class="leaderboard__header">
+                            <span class="leaderboard__rank">7.</span>
                             <span class="leaderboard__name">Adrian Tomine</span>
                         </div>
                         <div class="leaderboard__track">
@@ -151,7 +164,7 @@
                     
                     <li class="leaderboard__row">
                         <div class="leaderboard__header">
-                            <span class="leaderboard__rank">7.</span>
+                            <span class="leaderboard__rank">8.</span>
                             <span class="leaderboard__name">Amélie Nothomb</span>
                         </div>
                         <div class="leaderboard__track">
@@ -164,7 +177,7 @@
                     
                     <li class="leaderboard__row">
                         <div class="leaderboard__header">
-                            <span class="leaderboard__rank">8.</span>
+                            <span class="leaderboard__rank">9.</span>
                             <span class="leaderboard__name">Annie Ernaux</span>
                         </div>
                         <div class="leaderboard__track">
@@ -177,21 +190,8 @@
                     
                     <li class="leaderboard__row">
                         <div class="leaderboard__header">
-                            <span class="leaderboard__rank">9.</span>
-                            <span class="leaderboard__name">Antonio Tabucchi</span>
-                        </div>
-                        <div class="leaderboard__track">
-                            <div class="leaderboard__bar-wrap">
-                                <div class="leaderboard__bar" style="width: 20%"></div>
-                            </div>
-                            <span class="leaderboard__count">1</span>
-                        </div>
-                    </li>
-                    
-                    <li class="leaderboard__row">
-                        <div class="leaderboard__header">
                             <span class="leaderboard__rank">10.</span>
-                            <span class="leaderboard__name">Anónimo</span>
+                            <span class="leaderboard__name">Antonio Tabucchi</span>
                         </div>
                         <div class="leaderboard__track">
                             <div class="leaderboard__bar-wrap">
@@ -211,7 +211,7 @@
     (function () {
         // ── Data (rendered once at build time) ───────────────────
         const pubDecadeLabels = ["100","120","1550","1870","1880","1920","1930","1940","1950","1960","1980","1990","2000","2010","2020"];
-        const pubDecadeCounts = [1,1,1,5,1,1,4,1,2,2,4,5,5,6,6];
+        const pubDecadeCounts = [1,1,1,5,1,1,5,1,2,2,4,5,5,6,6];
         const typeCounts      = [
             29,
             11,
@@ -219,8 +219,8 @@
             0,
             0
         ];
-        const tagLabels = ["estoicismo","estados unidos","cómic","francia","japón","episodios nacionales","en inglés","filosofía","clásicos","no ficción","españa","novela"];
-        const tagCounts = [3,3,3,4,5,5,5,6,9,11,12,29];
+        const tagLabels = ["estados unidos","bélgica","francia","cómic","japón","episodios nacionales","en inglés","filosofía","clásicos","no ficción","españa","novela"];
+        const tagCounts = [3,3,4,4,5,5,5,6,9,11,12,29];
 
         function isLightTheme() {
             return document.documentElement.getAttribute('data-theme') === 'light';
