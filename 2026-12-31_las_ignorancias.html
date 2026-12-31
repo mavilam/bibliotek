@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Las ignorancias — Bibliotek</title>
+    
+    <meta name="description" content="Javier Velaza · 2025">
+    <meta property="og:title" content="Las ignorancias — Bibliotek">
+    <meta property="og:description" content="Javier Velaza · 2025">
+
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek/assets/card.png">
+    <meta property="og:url" content="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek&#x2F;2026-12-31_las_ignorancias.html">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔖</text></svg>">
+    <script>
+        (function () {
+            try {
+                var stored = localStorage.getItem('theme');
+                var theme = stored || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) { }
+        })();
+    </script>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar entre tema claro y oscuro"
+        title="Cambiar tema"></button>
+    
+    <article>
+        <nav class="homie"><a href="https:&#x2F;&#x2F;mavilam.github.io&#x2F;bibliotek/index.html">inicio</a></nav>
+        <h1>Las ignorancias</h1>
+        <div class="meta">
+            <span>Javier Velaza</span>
+            <span>2025</span>
+            <span class="rating">✦✦✦✦✦</span>
+            <p class="date-read">Leído el 2026-12-31</p>
+            <div class="tags">
+                
+                <span>poesía</span>
+                
+                <span>españa</span>
+                
+            </div>
+        </div>
+        <hr class="review-divider">
+        <div class="content">
+            <p>Termino el año con un poemario bastante especial. He ido leyendo sus poemas de poco en poco durante todo el 2026 hasta poder leerlo completo teniendo el libro físico en mis manos.</p>
+<p>Javier Velaza basa su libro en una serie de sentencias de Gorgias, maestro y filósofo de la antigua Grecia; estas sentencias queda reflejadas en el primer poema:</p>
+<p>No sabemos seguro casi nada
+sobre Gorgias. Que nació en Leontinos,
+que era soltero y destestó el banquete,
+que llegó a vivir ciento ocho años.
+Que dijo: <em>Nada existe. Y si algo</em>
+<em>existiera, sería incognoscible.</em>
+<em>Y si algo existiera y fuera cognoscible</em>
+<em>sería incomunicable</em>. Que, después
+de afirmarlo, tuvo aún el coraje
+de consagrar su vida a la enseñanza.</p>
+<p>El poemario tiene tres partes, una por cada sentencia, y un corolario.</p>
+<p>Velaza derrocha sabiduría. No por su conocimiento del mundo antiguo o de qué es un fotón, sino porque deja claro que sabe de que trata la vida: de saber que nuestra ignorancia es nuestro mejor don, que en la debilidad se apoya el universo o que, aún siendo consciente de que amamos como lo han hecho los que vinieron antes que nosotros, hay que innovar en cada mimo.</p>
+
+        </div>
+    </article>
+
+    <hr class="review-divider">
+    <footer class="footer">
+        <p>A no ser que se indique, todo lo escrito en este rincón de internet sale de la mente de un humano (yo mismo).
+        </p>
+    </footer>
+    <script>
+        (function () {
+            var root = document.documentElement;
+            var btn = document.getElementById('theme-toggle');
+
+            function currentTheme() {
+                return root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+            }
+
+            function applyIcon(theme) {
+                btn.textContent = theme === 'dark' ? '☀️' : '🌙';
+            }
+
+            applyIcon(currentTheme());
+
+            btn.addEventListener('click', function () {
+                var next = currentTheme() === 'light' ? 'dark' : 'light';
+                root.setAttribute('data-theme', next);
+                try { localStorage.setItem('theme', next); } catch (e) { }
+                applyIcon(next);
+                document.dispatchEvent(new CustomEvent('themechange', { detail: { theme: next } }));
+            });
+        })();
+    </script>
+</body>
+
+</html>
